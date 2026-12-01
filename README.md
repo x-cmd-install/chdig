@@ -48,12 +48,12 @@ Total: **36,509** lines of code across **112** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 3 | 0 | 0 | 0 | 3 |
-| last60d | 2026-10-01 | 3 | 6 | 0 | 0 | 0 | 20 |
-| 90d | 2026-09-01 | 3 | 10 | 0 | 0 | 0 | 52 |
-| last180d | 2026-06-03 | 6 | 48 | 0 | 7 | 2 | 293 |
-| 360d | 2025-12-05 | 15 | 74 | 0 | 25 | 3 | 469 |
-| last720d | 2024-12-10 | 25 | 148 | 0 | 78 | 3 | 784 |
+| 30d | 2026-11-01 | 2 | 3 | 0 | 0 | 0 | 3 |
+| last60d | 2026-10-02 | 3 | 6 | 0 | 0 | 0 | 20 |
+| 90d | 2026-09-02 | 3 | 10 | 0 | 0 | 0 | 52 |
+| last180d | 2026-06-04 | 6 | 48 | 0 | 7 | 2 | 293 |
+| 360d | 2025-12-06 | 15 | 74 | 0 | 25 | 3 | 469 |
+| last720d | 2024-12-11 | 25 | 148 | 0 | 78 | 3 | 784 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for chdig lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:34:14Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:33:31Z._
