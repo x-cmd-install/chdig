@@ -1,3 +1,15 @@
+- repo: terra_rawhide
+  srcname: chdig
+  binname: chdig-debuginfo
+  visiblename: chdig-debuginfo
+  version: 26.11.1
+  origversion: 26.11.1-1.fcrawhide
+  status: newest
+  summary: Debug information for package chdig
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
 - repo: aur
   srcname: chdig-bin
   binname: chdig-bin
@@ -121,38 +133,14 @@
   srcname: chdig
   binname: chdig
   visiblename: chdig
-  version: 26.10.1
-  origversion: 26.10.1-1.fcrawhide
-  status: legacy
+  version: 26.11.1
+  origversion: 26.11.1-1.fcrawhide
+  status: newest
   summary: Dig into ClickHouse with TUI interface
   licenses:
     - MIT
   categories:
     - Unspecified
-- repo: terra_rawhide
-  srcname: chdig
-  binname: chdig-debuginfo
-  visiblename: chdig-debuginfo
-  version: 26.10.1
-  origversion: 26.10.1-1.fcrawhide
-  status: legacy
-  summary: Debug information for package chdig
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
-- repo: terra_rawhide
-  srcname: chdig
-  binname: chdig-debugsource
-  visiblename: chdig-debugsource
-  version: 26.10.1
-  origversion: 26.10.1-1.fcrawhide
-  status: legacy
-  summary: Debug sources for package chdig
-  licenses:
-    - MIT
-  categories:
-    - Development/Debug
 - repo: terra_rawhide
   srcname: chdig
   binname: chdig
@@ -173,6 +161,18 @@
   origversion: 26.11.1-1.fcrawhide
   status: newest
   summary: Debug information for package chdig
+  licenses:
+    - MIT
+  categories:
+    - Development/Debug
+- repo: terra_rawhide
+  srcname: chdig
+  binname: chdig-debugsource
+  visiblename: chdig-debugsource
+  version: 26.11.1
+  origversion: 26.11.1-1.fcrawhide
+  status: newest
+  summary: Debug sources for package chdig
   licenses:
     - MIT
   categories:
