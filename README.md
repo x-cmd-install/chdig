@@ -33,7 +33,7 @@ Total: **36,552** lines of code across **112** files in the top 5 languages.
 ## Release
 
 - **Latest**: `latest` (2026-11-16)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-12
 - **Assets in release**: 21
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **36,552** lines of code across **112** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 189 · **Open PRs**: 0 · **Closed issues**: 110 · **Open issues**: 4 · **Commits**: 1355
+- **Releases**: 34 · **Merged PRs**: 189 · **Open PRs**: 1 · **Closed issues**: 110 · **Open issues**: 4 · **Commits**: 1356
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 4 | 0 | 0 | 0 | 7 |
-| last60d | 2026-10-13 | 2 | 7 | 0 | 0 | 0 | 24 |
-| 90d | 2026-09-13 | 3 | 10 | 0 | 0 | 0 | 47 |
-| last180d | 2026-06-15 | 6 | 37 | 0 | 7 | 2 | 242 |
-| 360d | 2025-12-17 | 15 | 76 | 0 | 25 | 3 | 463 |
-| last720d | 2024-12-22 | 25 | 150 | 0 | 78 | 3 | 789 |
+| 30d | 2026-11-13 | 2 | 2 | 1 | 0 | 0 | 5 |
+| last60d | 2026-10-14 | 2 | 7 | 1 | 0 | 0 | 22 |
+| 90d | 2026-09-14 | 3 | 10 | 1 | 0 | 0 | 39 |
+| last180d | 2026-06-16 | 6 | 37 | 1 | 7 | 2 | 234 |
+| 360d | 2025-12-18 | 15 | 76 | 1 | 25 | 3 | 464 |
+| last720d | 2024-12-23 | 25 | 150 | 1 | 78 | 3 | 790 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for chdig lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:31:45Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:51:08Z._
