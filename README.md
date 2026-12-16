@@ -14,11 +14,11 @@ x install chdig
 
 ## Code insight
 
-Total: **37,664** lines of code across **113** files in the top 5 languages.
+Total: **38,802** lines of code across **116** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 36,716 | 1,631 | 3,602 | 94 |
+| Rust | 37,854 | 1,598 | 3,618 | 97 |
 | Sh | 590 | 59 | 71 | 2 |
 | Yaml | 161 | 21 | 8 | 13 |
 | Makefile | 93 | 23 | 25 | 1 |
@@ -33,7 +33,7 @@ Total: **37,664** lines of code across **113** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v26.12.1` (2026-12-13)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-15
 - **Assets in release**: 21
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **37,664** lines of code across **113** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 191 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 3 · **Commits**: 1361
+- **Releases**: 35 · **Merged PRs**: 193 · **Open PRs**: 0 · **Closed issues**: 111 · **Open issues**: 3 · **Commits**: 1376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 3 | 4 | 0 | 0 | 0 | 10 |
-| last60d | 2026-10-16 | 3 | 9 | 0 | 0 | 0 | 27 |
-| 90d | 2026-09-16 | 4 | 11 | 0 | 0 | 0 | 44 |
-| last180d | 2026-06-18 | 6 | 37 | 0 | 7 | 2 | 239 |
-| 360d | 2025-12-20 | 16 | 78 | 0 | 26 | 2 | 469 |
-| last720d | 2024-12-25 | 26 | 152 | 0 | 79 | 2 | 795 |
+| 30d | 2026-11-16 | 3 | 6 | 0 | 0 | 0 | 23 |
+| last60d | 2026-10-17 | 3 | 11 | 0 | 0 | 0 | 40 |
+| 90d | 2026-09-17 | 4 | 13 | 0 | 0 | 0 | 57 |
+| last180d | 2026-06-19 | 6 | 39 | 0 | 7 | 2 | 252 |
+| 360d | 2025-12-21 | 16 | 80 | 0 | 26 | 2 | 482 |
+| last720d | 2024-12-26 | 26 | 154 | 0 | 79 | 2 | 810 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for chdig lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:56:39Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:29:37Z._
