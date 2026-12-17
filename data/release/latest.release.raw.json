@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6893972,
       "digest": "sha256:0ae4c446fc408365e4c098dec161629c3a66eab0c09ba0b4c6f8ffb29612a0c2",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-13T16:26:15Z",
       "updated_at": "2026-12-13T16:26:16Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-26.12.1-x86_64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 16499200,
       "digest": "sha256:35e4c30de97c13c1c01b99c0b1f8e0c3e9417a81339b1091890378c86aad8f60",
-      "download_count": 26,
+      "download_count": 30,
       "created_at": "2026-12-13T16:26:11Z",
       "updated_at": "2026-12-13T16:26:12Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-windows-x86_64.exe"
