@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 6956083,
       "digest": "sha256:1cff2a1963e06270caa9967d8f97ce1664cc25501153b0754788694221f7d9e8",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-13T16:26:26Z",
       "updated_at": "2026-12-13T16:26:27Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-26.12.1-1.aarch64.rpm"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 7289745,
       "digest": "sha256:464f8c5a3e8c10ac92c77e71b14c6381287cf759113730ded2a01267d1419ea9",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-13T16:26:14Z",
       "updated_at": "2026-12-13T16:26:15Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-26.12.1-1.x86_64.rpm"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 6893972,
       "digest": "sha256:0ae4c446fc408365e4c098dec161629c3a66eab0c09ba0b4c6f8ffb29612a0c2",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-13T16:26:15Z",
       "updated_at": "2026-12-13T16:26:16Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-26.12.1-x86_64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 6956083,
       "digest": "sha256:1cff2a1963e06270caa9967d8f97ce1664cc25501153b0754788694221f7d9e8",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-13T16:26:33Z",
       "updated_at": "2026-12-13T16:26:34Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-latest.aarch64.rpm"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 7289745,
       "digest": "sha256:464f8c5a3e8c10ac92c77e71b14c6381287cf759113730ded2a01267d1419ea9",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-13T16:26:21Z",
       "updated_at": "2026-12-13T16:26:22Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-latest.x86_64.rpm"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 7048634,
       "digest": "sha256:7927340509ce84655ecd243a890c56de141a49d2d74f577ddf9e685b650108c4",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-13T16:26:23Z",
       "updated_at": "2026-12-13T16:26:23Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-latest_amd64.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 6783376,
       "digest": "sha256:b1c4b18a23403a3770c2976de7b485cb91d8f3edf7f4c75aab1ee3d1fc1402e9",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-13T16:26:34Z",
       "updated_at": "2026-12-13T16:26:35Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-latest_arm64.deb"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 16499200,
       "digest": "sha256:35e4c30de97c13c1c01b99c0b1f8e0c3e9417a81339b1091890378c86aad8f60",
-      "download_count": 38,
+      "download_count": 58,
       "created_at": "2026-12-13T16:26:11Z",
       "updated_at": "2026-12-13T16:26:12Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig-windows-x86_64.exe"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 7048634,
       "digest": "sha256:7927340509ce84655ecd243a890c56de141a49d2d74f577ddf9e685b650108c4",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-13T16:26:24Z",
       "updated_at": "2026-12-13T16:26:25Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig_26.12.1_amd64.deb"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 6783376,
       "digest": "sha256:b1c4b18a23403a3770c2976de7b485cb91d8f3edf7f4c75aab1ee3d1fc1402e9",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-13T16:26:35Z",
       "updated_at": "2026-12-13T16:26:36Z",
       "browser_download_url": "https://github.com/azat/chdig/releases/download/v26.12.1/chdig_26.12.1_arm64.deb"
