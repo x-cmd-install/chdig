@@ -48,12 +48,12 @@ Total: **38,802** lines of code across **116** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 6 | 0 | 0 | 0 | 23 |
-| last60d | 2026-10-25 | 3 | 11 | 0 | 0 | 0 | 40 |
-| 90d | 2026-09-25 | 4 | 13 | 0 | 0 | 0 | 57 |
-| last180d | 2026-06-27 | 6 | 38 | 0 | 7 | 1 | 252 |
-| 360d | 2025-12-29 | 16 | 80 | 0 | 26 | 2 | 474 |
-| last720d | 2025-01-03 | 26 | 154 | 0 | 79 | 2 | 810 |
+| 30d | 2026-11-25 | 2 | 6 | 0 | 0 | 0 | 23 |
+| last60d | 2026-10-26 | 3 | 11 | 0 | 0 | 0 | 40 |
+| 90d | 2026-09-26 | 4 | 13 | 0 | 0 | 0 | 57 |
+| last180d | 2026-06-28 | 6 | 38 | 0 | 7 | 1 | 252 |
+| 360d | 2025-12-30 | 16 | 80 | 0 | 26 | 2 | 474 |
+| last720d | 2025-01-04 | 26 | 154 | 0 | 79 | 2 | 810 |
 
 ## Release assets
 
@@ -81,6 +81,14 @@ Total: **38,802** lines of code across **116** files in the top 5 languages.
 | [chdig_26.12.1_amd64.deb](https://github.com/azat/chdig/releases/download/v26.12.1/chdig_26.12.1_amd64.deb) | 6.7 MiB | `runtime/deb/amd64` |
 | [chdig_26.12.1_arm64.deb](https://github.com/azat/chdig/releases/download/v26.12.1/chdig_26.12.1_arm64.deb) | 6.5 MiB | `runtime/deb/arm64` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/chdig). **10** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `26.12.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for chdig lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `chdig` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +98,4 @@ Install metadata for chdig lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:41:22Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:51:15Z._
